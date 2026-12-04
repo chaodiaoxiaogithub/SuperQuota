@@ -119,10 +119,27 @@
 
 ### 如何获取 Pro 激活码（¥10 永久买断）
 
-1. **购买激活码**：
-   - 在本仓库 [**Issues / 购买咨询**](https://github.com/chaodiaoxiaogithub/SuperQuota/issues/new?title=%E8%B4%AD%E4%B9%B0%20SuperQuota%20Pro%20%E6%BF%80%E6%B4%BB%E7%A0%81) 留言或联系作者微信 / 爱发电（即将补充自助发卡链接，购买后立即获得 `SQ-PRO1-XXXX-XXXXXXXXXXXX` 永久激活码）；
-2. **一秒激活**：
-   - 打开 SuperQuota → 点击标题旁 **`✦ 解锁 Pro`** → 点击 **`粘贴`** → **`立即激活`**，离线秒生效，无需登录任何额外账号。
+1. **扫码支付 ¥10**（微信或支付宝均可，付款备注建议填写你的 **GitHub 用户名或邮箱**）：
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="260">
+        <img src="assets/wechat-pay.jpg" width="220" alt="微信支付 ¥10" /><br />
+        <strong>微信扫码支付 ¥10</strong>
+      </td>
+      <td align="center" width="260">
+        <img src="assets/alipay.jpg" width="220" alt="支付宝 ¥10" /><br />
+        <strong>支付宝扫码支付 ¥10</strong>
+      </td>
+    </tr>
+  </table>
+</div>
+
+2. **领取专属永久激活码**：
+   - 支付完成后，点击 [**提交领码登记**](https://github.com/chaodiaoxiaogithub/SuperQuota/issues/new?title=%E5%B7%B2%E4%BB%98%E6%AC%BE%E9%A2%86%E5%8F%96%20SuperQuota%20Pro%20%E6%BF%80%E6%B4%BB%E7%A0%81&body=%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%EF%BC%88%E5%BE%AE%E4%BF%A1%2F%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%89%EF%BC%9A%0A%E4%BB%98%E6%AC%BE%E6%97%B6%E9%97%B4%E6%88%96%E5%8D%95%E5%8F%B7%E5%90%8E%E5%9B%9B%E4%BD%8D%EF%BC%9A%0A%E6%8E%A5%E6%94%B6%E6%BF%80%E6%B4%BB%E7%A0%81%E7%9A%84%E9%82%AE%E7%AE%B1%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%EF%BC%9A)（写明付款方式 + 付款时间或单号后四位），核对后立刻发放你的专属永久激活码 `SQ-PRO1-XXXX-XXXXXXXXXXXX`（若留邮箱会私发至邮箱，保护隐私）；
+3. **一秒离线激活**：
+   - 打开 SuperQuota → 点击标题旁 **`✦ 解锁 Pro`** → 点击 **`粘贴`** → **`立即激活`**，macOS &amp; Windows 双端通用、永久有效。
 
 ---
 
