@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SuperQuota — Apple 质感 AI 编程多账号实时额度管家</title>
+  <meta name="description" content="macOS & Windows 原生 AI 编程多账号实时额度监控：Antigravity、Codex、Claude Code、Cursor、GitHub Copilot。免费下载，¥10 永久买断 Pro。" />
+  <style>
+    :root {
+      --bg: #0b1020; --surface: rgba(255,255,255,0.06); --border: rgba(255,255,255,0.12);
+      --fg: #f8fafc; --muted: #94a3b8; --blue: #0a84ff; --indigo: #5e5ce6; --green: #30d158;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(99,102,241,0.30), transparent 44%),
+        radial-gradient(circle at 82% 10%, rgba(14,165,233,0.24), transparent 42%),
+        var(--bg);
+      color: var(--fg); line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; color: #fff; text-decoration: none; }
+    .brand img { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; gap: 22px; align-items: center; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; transition: color .15s; }
+    .nav-links a:hover { color: #fff; }
+    .hero { text-align: center; padding: 64px 0 36px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.08); border: 1px solid var(--border);
+      padding: 5px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 600; color: #e2e8f0;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px; }
+    .sub { font-size: 17px; color: var(--muted); max-width: 680px; margin: 0 auto 28px; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-bottom: 42px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-size: 15px; font-weight: 650;
+      text-decoration: none; transition: transform .15s, opacity .15s;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-pri { background: linear-gradient(90deg, var(--blue), var(--indigo)); color: #fff; box-shadow: 0 10px 28px rgba(10,132,255,0.34); }
+    .btn-sec { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--border); }
+    .shot { width: 100%; border-radius: 20px; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 28px 80px rgba(0,0,0,0.48); display: block; }
+    section { padding: 56px 0; }
+    h2 { font-size: 30px; font-weight: 750; letter-spacing: -0.02em; text-align: center; margin-bottom: 10px; }
+    .sec-sub { text-align: center; color: var(--muted); margin-bottom: 32px; font-size: 15px; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; max-width: 820px; margin: 0 auto; }
+    .plan {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 28px;
+      display: flex; flex-direction: column;
+    }
+    .plan.pro {
+      background: linear-gradient(160deg, rgba(94,92,230,0.22), rgba(10,132,255,0.12));
+      border-color: rgba(129,140,248,0.55); box-shadow: 0 20px 60px rgba(94,92,230,0.22);
+    }
+    .price { font-size: 42px; font-weight: 800; margin: 12px 0 4px; }
+    .price span { font-size: 15px; font-weight: 500; color: var(--muted); }
+    ul { list-style: none; display: grid; gap: 10px; margin: 18px 0 24px; font-size: 14px; color: #e2e8f0; }
+    footer { text-align: center; padding: 36px 0 48px; color: var(--muted); font-size: 13px; border-top: 1px solid rgba(255,255,255,0.07); }
+    footer a { color: #93c5fd; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#"><img src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/icon-512.png" alt="SuperQuota" />SuperQuota</a>
+      <div class="nav-links">
+        <a href="#features">核心亮点</a>
+        <a href="#pricing">¥10 永久买断</a>
+        <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">下载安装包</a>
+        <a href="https://github.com/chaodiaoxiaogithub/SuperQuota">GitHub</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <div class="pill">✦ macOS &amp; Windows 原生双端 · Apple Liquid Glass</div>
+      <h1>抬头一秒，掌控全部 AI 编程额度</h1>
+      <p class="sub">全机自动扫描 Antigravity · Codex · Claude Code · Cursor · GitHub Copilot。多号独立隔离不串号，额度耗尽自动推荐空闲号，重置恢复瞬间弹窗提醒。</p>
+      <div class="cta-row">
+        <a class="btn btn-pri" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ 免费下载 macOS (.dmg)</a>
+        <a class="btn btn-sec" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ 免费下载 Windows (.exe)</a>
+      </div>
+      <img class="shot" src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/hero-showcase.png" alt="SuperQuota Preview" />
+    </div>
+
+    <section id="features">
+      <h2>3 套 Apple 菜单栏风格 + 额度恢复瞬间提醒</h2>
+      <p class="sec-sub">原生 SwiftUI 与 Rust/Tauri 打造，告别笨重 Electron，常驻状态栏几乎零资源占用</p>
+      <img class="shot" src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/menubar-and-hud.png" alt="SuperQuota MenuBar and Alerts" />
+    </section>
+
+    <section id="pricing">
+      <h2>简单透明：第 1 个账号永久免费，¥10 解锁全功能 Pro</h2>
+      <p class="sec-sub">无订阅、零月费、不限设备系统，一杯奶茶钱永久拥有 macOS + Windows 双端 Pro</p>
+      <div class="pricing">
+        <div class="plan">
+          <div style="font-weight:700;font-size:18px">Free 免费版</div>
+          <div class="price">¥0 <span>永久免费</span></div>
+          <ul>
+            <li>✓ 全机自动扫描 5 大主流 AI Agent</li>
+            <li>✓ 完整监控第 1 个账号 5h / 本周额度</li>
+            <li>✓ 顶部状态栏 / Windows 托盘实时展示</li>
+            <li>✓ 本地网页看板 &amp; T3 Code HTTP 桥接</li>
+          </ul>
+          <a class="btn btn-sec" style="justify-content:center;margin-top:auto" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">立即免费下载</a>
+        </div>
+
+        <div class="plan pro">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <span style="font-weight:700;font-size:18px">Pro 永久买断版</span>
+            <span style="background:linear-gradient(90deg,#5e5ce6,#bf5af2);padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700">最受欢迎</span>
+          </div>
+          <div class="price">¥10 <span>一次买断 · 终身有效</span></div>
+          <ul>
+            <li>✦ 无限多账号同屏监控（2/3/10+ 账号不限量）</li>
+            <li>✦ 多账号一键独立隔离登录，彻底防串号</li>
+            <li>✦ 额度归零切号建议 + 重置恢复瞬间系统通知</li>
+            <li>✦ 桌面置顶悬浮窗 HUD + 全部 3 套菜单栏样式</li>
+            <li>✦ macOS &amp; Windows 双端通用 · 免费更新</li>
+          </ul>
+          <a class="btn btn-pri" style="justify-content:center;margin-top:auto" href="https://github.com/chaodiaoxiaogithub/SuperQuota#pro">¥10 获取永久激活码</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>SuperQuota · Native macOS &amp; Windows AI Coding Quota Monitor · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota">GitHub</a> · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/issues">反馈建议</a></p>
+    </footer>
+  </div>
+</body>
+</html>
