@@ -3,21 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>SuperQuota — Apple Liquid Glass 质感 AI 编程多账号实时额度监控（macOS &amp; Windows）</title>
-  <meta name="description" content="macOS SwiftUI &amp; Windows Rust 原生 AI 编程多账号实时额度监控：Antigravity、OpenAI Codex、Claude Code、Cursor、GitHub Copilot。100% 本地运行零上传，单账号永久免费，¥10 永久买断 Pro。" />
-  <meta name="keywords" content="SuperQuota,AI编程额度监控,Claude Code usage monitor,OpenAI Codex quota,Cursor usage,Antigravity quota,GitHub Copilot usage,macOS menu bar,Windows tray,Liquid Glass" />
+  <title>SuperQuota — Apple 质感 AI 编程多账号实时额度监控（macOS · Windows · iPhone）</title>
+  <meta name="description" content="macOS SwiftUI、Windows Rust 与 iPhone 原生三端 AI 编程多账号实时额度监控：Antigravity、OpenAI Codex、Claude Code、Cursor、GitHub Copilot。局域网秒连电脑或官方页直连，单账号永久免费，¥10 永久买断三端 Pro。" />
+  <meta name="keywords" content="SuperQuota,AI编程额度监控,iPhone AI额度,Claude Code usage monitor,OpenAI Codex quota,Cursor usage,Antigravity quota,GitHub Copilot usage,macOS menu bar,Windows tray,iOS app" />
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/icon-512.png" />
 
-  <!-- OpenGraph / Social Share Card -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://chaodiaoxiaogithub.github.io/SuperQuota/" />
-  <meta property="og:title" content="SuperQuota — 抬头一秒，掌控全部 AI 编程额度" />
-  <meta property="og:description" content="Apple Liquid Glass 原生 macOS 菜单栏 &amp; Windows 托盘监控：Antigravity · Codex · Claude Code · Cursor · Copilot。100% 本地运行，单号永久免费，¥10 买断双端 Pro。" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/hero-showcase.png" />
+  <meta property="og:title" content="SuperQuota v1.6 — macOS · Windows · iPhone 三端 AI 编程额度管家" />
+  <meta property="og:description" content="Apple Liquid Glass 原生三端监控：Antigravity · Codex · Claude Code · Cursor · Copilot。局域网 Bonjour 秒连电脑，手机直连官方登录页，单号免费，¥10 买断三端通用 Pro。" />
+  <meta property="og:image" content="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/ios-showcase.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="SuperQuota — Native AI Coding Quota Monitor for macOS &amp; Windows" />
-  <meta name="twitter:description" content="Monitor Claude Code, Codex, Cursor, Antigravity &amp; GitHub Copilot quotas right in your menu bar or tray. 100% local, zero telemetry, Free for 1st account." />
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/hero-showcase.png" />
+  <meta name="twitter:title" content="SuperQuota v1.6 — Native AI Coding Quota Monitor (macOS · Windows · iPhone)" />
+  <meta name="twitter:description" content="Monitor Claude Code, Codex, Cursor, Antigravity &amp; Copilot quotas on Mac, Windows &amp; iPhone. 100% local, LAN Bonjour sync, ¥10 lifetime Pro across all 3 platforms." />
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/ios-showcase.png" />
 
   <style>
     :root {
@@ -51,19 +50,17 @@
       margin-bottom: 18px;
     }
     h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 14px; }
-    .sub { font-size: 17px; color: var(--muted); max-width: 700px; margin: 0 auto 20px; }
-    .agent-tags {
-      display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 28px;
-    }
+    .sub { font-size: 17px; color: var(--muted); max-width: 720px; margin: 0 auto 20px; }
+    .agent-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
     .agent-tag {
       font-size: 12.5px; font-weight: 600; color: #cbd5e1;
       background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
       padding: 4px 12px; border-radius: 999px;
     }
-    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-bottom: 40px; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
     .btn {
       display: inline-flex; align-items: center; gap: 8px;
-      padding: 13px 26px; border-radius: 999px; font-size: 15px; font-weight: 650;
+      padding: 13px 24px; border-radius: 999px; font-size: 14.5px; font-weight: 650;
       text-decoration: none; transition: transform .15s, opacity .15s;
     }
     .btn:hover { transform: translateY(-1px); opacity: 0.94; }
@@ -74,9 +71,7 @@
       display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;
       margin-top: 32px; text-align: left;
     }
-    .trust-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px;
-    }
+    .trust-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; }
     .trust-card h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; color: #fff; }
     .trust-card p { font-size: 13.5px; color: var(--muted); line-height: 1.55; }
     section { padding: 54px 0; }
@@ -115,19 +110,19 @@
     <nav>
       <a class="brand" href="#"><img src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/icon-512.png" alt="SuperQuota" />SuperQuota</a>
       <div class="nav-links">
-        <a href="#security">隐私安全</a>
-        <a href="#features">核心亮点</a>
+        <a href="#iphone">iPhone 端</a>
+        <a href="#features">Mac 顶栏</a>
         <a href="#windows">Windows 端</a>
-        <a href="#pricing">¥10 永久买断</a>
-        <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">下载安装包</a>
+        <a href="#pricing">¥10 三端买断</a>
+        <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">下载 v1.6.0</a>
         <a href="https://github.com/chaodiaoxiaogithub/SuperQuota">⭐️ GitHub</a>
       </div>
     </nav>
 
     <div class="hero">
-      <div class="pill">✦ macOS &amp; Windows 纯原生双端 · Apple Liquid Glass · 单号永久免费</div>
-      <h1>抬头一秒，掌控全部 AI 编程额度</h1>
-      <p class="sub">告别写到一半突然撞限额墙。全机自动扫描本机 AI 编程账号，多号独立隔离不串号，额度归零推荐满血备用号，重置回血瞬间弹窗提醒。</p>
+      <div class="pill">✦ v1.6.0 全新上线 · macOS · Windows · iPhone 纯原生三端联动</div>
+      <h1>抬头一秒、掏出手机，掌控全部 AI 编程额度</h1>
+      <p class="sub">告别写到一半突然撞限额墙。电脑端自动扫描 5 大 AI 编程工具，iPhone 端支持局域网 Bonjour 秒连电脑或直接拉起官方登录页直连，多号隔离不串号，重置回血瞬间提醒。</p>
       <div class="agent-tags">
         <span class="agent-tag">Antigravity (IDE / CLI)</span>
         <span class="agent-tag">OpenAI Codex</span>
@@ -136,26 +131,33 @@
         <span class="agent-tag">GitHub Copilot</span>
       </div>
       <div class="cta-row">
-        <a class="btn btn-pri" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ 免费下载 macOS (.dmg · 2MB)</a>
-        <a class="btn btn-sec" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ 免费下载 Windows (.exe · 3MB)</a>
+        <a class="btn btn-pri" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ macOS (.dmg · 2MB)</a>
+        <a class="btn btn-sec" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ iPhone (.ipa · 1.8MB)</a>
+        <a class="btn btn-sec" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">⬇ Windows (.exe · 3MB)</a>
       </div>
       <img class="shot" src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/hero-showcase.png" alt="SuperQuota macOS Light and Dark Liquid Glass Preview" />
 
       <div id="security" class="trust-grid">
         <div class="trust-card">
           <h3>🔐 100% 本地运行 · 欢迎抓包验证</h3>
-          <p>零云端中转、零遥测上报，仅本机直连官方额度接口（OpenAI / Anthropic / Cursor / GitHub）。随时可用 Proxyman / Little Snitch 审计，绝不上传任何 Token。</p>
+          <p>零云端中转、零遥测上报，仅本机直连官方额度接口与同 Wi-Fi 内网 Bridge。随时可用 Proxyman / Little Snitch 审计，绝不上传任何 Token。</p>
         </div>
         <div class="trust-card">
-          <h3>⚡ 纯原生轻量 · 告别 Electron</h3>
-          <p>macOS 原生 SwiftUI + AppKit（仅 2 MB），Windows 原生 Rust + Tauri v2（安装器仅 3 MB，另提供单文件绿色版），全天常驻几乎零内存占用。</p>
+          <h3>📱 三端纯原生 · 告别笨重 Electron</h3>
+          <p>macOS SwiftUI（2 MB）、iPhone SwiftUI（1.8 MB）、Windows Rust/Tauri v2（3 MB），轻到几乎零内存占用。</p>
         </div>
         <div class="trust-card">
-          <h3>🔑 离线永久激活 · 绝不订阅割韭菜</h3>
-          <p>第 1 个账号永久免费使用；Pro 采用本地 HMAC-SHA256 离线签名校验，¥10 买断 macOS + Windows 双端通用，不绑设备、不怕停服。</p>
+          <h3>🔑 ¥10 买断三端通用 · 绝不订阅</h3>
+          <p>第 1 个账号永久免费使用；Pro 采用本地 HMAC-SHA256 离线签名校验，一套激活码同时解锁 Mac + Win + iPhone，不绑设备、永不怕停服。</p>
         </div>
       </div>
     </div>
+
+    <section id="iphone">
+      <h2>全新 iPhone 原生端 · 局域网秒连 &amp; 官方登录页直连</h2>
+      <p class="sec-sub">Bonjour 自动发现电脑端内网 IP（告别 127.0.0.1），也支持手机独立拉起官方 Safari 登录页授权，令牌仅存 iOS 钥匙串</p>
+      <img class="shot" src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/ios-showcase.png" alt="SuperQuota iPhone Native App Showcase" />
+    </section>
 
     <section id="features">
       <h2>3 套 Apple 菜单栏风格 + 额度恢复瞬间提醒</h2>
@@ -165,21 +167,21 @@
 
     <section id="windows">
       <h2>Windows 原生托盘端同步支持</h2>
-      <p class="sec-sub">自动读取系统代理，支持绿色免安装运行，检测本机 Antigravity IDE 一键配置登录</p>
+      <p class="sec-sub">自动读取系统代理，支持绿色免安装运行，局域网内网 Bridge 同样支持 iPhone 直连</p>
       <img class="shot" src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/windows-and-pro.png" alt="SuperQuota Windows Native App and Pro Overview" />
     </section>
 
     <section id="pricing">
-      <h2>简单透明：第 1 个账号永久免费，¥10 解锁全功能 Pro</h2>
-      <p class="sec-sub">无订阅、零月费、不限设备系统，一杯奶茶钱永久拥有 macOS + Windows 双端 Pro</p>
+      <h2>简单透明：第 1 个账号永久免费，¥10 解锁三端全功能 Pro</h2>
+      <p class="sec-sub">无订阅、零月费、不限设备系统，一杯奶茶钱永久拥有 macOS + Windows + iPhone 三端 Pro</p>
       <div class="pricing">
         <div class="plan">
           <div style="font-weight:700;font-size:18px">Free 免费版</div>
           <div class="price">¥0 <span>永久免费</span></div>
           <ul>
-            <li>✓ 全机自动扫描 5 大主流 AI Agent</li>
-            <li>✓ 完整监控第 1 个账号 5h / 本周额度</li>
-            <li>✓ 顶部状态栏 / Windows 托盘实时展示</li>
+            <li>✓ 全平台自动扫描 / 官方页直连 5 大 AI Agent</li>
+            <li>✓ 完整监控第 1 个账号 5h / 本周额度与倒计时</li>
+            <li>✓ Mac 顶栏 / Win 托盘 / iPhone 局域网同步</li>
             <li>✓ 本地网页看板 &amp; T3 Code HTTP 桥接</li>
           </ul>
           <a class="btn btn-sec" style="justify-content:center;margin-top:auto" href="https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest">立即免费下载</a>
@@ -187,24 +189,24 @@
 
         <div class="plan pro">
           <div style="display:flex;justify-content:space-between;align-items:center">
-            <span style="font-weight:700;font-size:18px">Pro 永久买断版</span>
+            <span style="font-weight:700;font-size:18px">Pro 永久买断版（三端通用）</span>
             <span style="background:linear-gradient(90deg,#5e5ce6,#bf5af2);padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700">最受欢迎</span>
           </div>
           <div class="price">¥10 <span>一次买断 · 终身有效</span></div>
           <ul>
             <li>✦ 无限多账号同屏监控（2/3/10+ 账号不限量）</li>
+            <li>✦ macOS + Windows + iPhone 三端一套码全部解锁</li>
             <li>✦ 多账号一键独立隔离登录，彻底防串号</li>
-            <li>✦ 额度归零切号建议 + 重置恢复瞬间系统通知</li>
+            <li>✦ 耗尽切号建议 + 重置回血提前本地推送提醒</li>
             <li>✦ 桌面置顶悬浮窗 HUD + 全部 3 套菜单栏样式</li>
-            <li>✦ macOS &amp; Windows 双端通用 · 免费更新</li>
           </ul>
-          <a class="btn btn-pri" style="justify-content:center;margin-top:auto" href="#pay">¥10 扫码获取永久激活码</a>
+          <a class="btn btn-pri" style="justify-content:center;margin-top:auto" href="#pay">¥10 扫码获取三端永久激活码</a>
         </div>
       </div>
 
       <div id="pay" class="pay-box">
-        <h3 style="font-size:21px;font-weight:750;margin-bottom:6px">扫码支付 ¥10 · 永久解锁 SuperQuota Pro</h3>
-        <p style="font-size:13.5px;color:var(--muted)">付款备注建议填写你的 GitHub 用户名或邮箱，支付后点击下方登记即可获取专属离线激活码</p>
+        <h3 style="font-size:21px;font-weight:750;margin-bottom:6px">扫码支付 ¥10 · 永久解锁三端 SuperQuota Pro</h3>
+        <p style="font-size:13.5px;color:var(--muted)">付款备注建议填写你的 GitHub 用户名或邮箱，支付后点击下方登记即可获取 macOS / Windows / iPhone 通用离线激活码</p>
         <div class="qr-grid">
           <div class="qr-card">
             <img src="https://raw.githubusercontent.com/chaodiaoxiaogithub/SuperQuota/main/assets/wechat-pay.jpg" alt="微信支付 ¥10" />
@@ -215,12 +217,12 @@
             <div>支付宝扫码支付 ¥10</div>
           </div>
         </div>
-        <a class="btn btn-pri" href="https://github.com/chaodiaoxiaogithub/SuperQuota/issues/new?title=%E5%B7%B2%E4%BB%98%E6%AC%BE%E9%A2%86%E5%8F%96%20SuperQuota%20Pro%20%E6%BF%80%E6%B4%BB%E7%A0%81&body=%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%EF%BC%88%E5%BE%AE%E4%BF%A1%2F%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%89%EF%BC%9A%0A%E4%BB%98%E6%AC%BE%E6%97%B6%E9%97%B4%E6%88%96%E5%8D%95%E5%8F%B7%E5%90%8E%E5%9B%9B%E4%BD%8D%EF%BC%9A%0A%E6%8E%A5%E6%94%B6%E6%BF%80%E6%B4%BB%E7%A0%81%E7%9A%84%E9%82%AE%E7%AE%B1%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%EF%BC%9A">✓ 已付款？点击登记领取永久激活码</a>
+        <a class="btn btn-pri" href="https://github.com/chaodiaoxiaogithub/SuperQuota/issues/new?title=%E5%B7%B2%E4%BB%98%E6%AC%BE%E9%A2%86%E5%8F%96%20SuperQuota%20Pro%20%E6%BF%80%E6%B4%BB%E7%A0%81&body=%E4%BB%98%E6%AC%BE%E6%96%B9%E5%BC%8F%EF%BC%88%E5%BE%AE%E4%BF%A1%2F%E6%94%AF%E4%BB%98%E5%AE%9D%EF%BC%89%EF%BC%9A%0A%E4%BB%98%E6%AC%BE%E6%97%B6%E9%97%B4%E6%88%96%E5%8D%95%E5%8F%B7%E5%90%8E%E5%9B%9B%E4%BD%8D%EF%BC%9A%0A%E6%8E%A5%E6%94%B6%E6%BF%80%E6%B4%BB%E7%A0%81%E7%9A%84%E9%82%AE%E7%AE%B1%EF%BC%88%E5%8F%AF%E9%80%89%EF%BC%89%EF%BC%9A">✓ 已付款？点击登记领取三端永久激活码</a>
       </div>
     </section>
 
     <footer>
-      <p>SuperQuota · Native macOS &amp; Windows AI Coding Quota Monitor · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota">GitHub</a> · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota#security">SHA-256 &amp; 隐私说明</a> · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/issues">反馈建议</a></p>
+      <p>SuperQuota · Native macOS, Windows &amp; iPhone AI Coding Quota Monitor · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota">GitHub</a> · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota#security">SHA-256 &amp; 隐私说明</a> · <a href="https://github.com/chaodiaoxiaogithub/SuperQuota/issues">反馈建议</a></p>
     </footer>
   </div>
 </body>
