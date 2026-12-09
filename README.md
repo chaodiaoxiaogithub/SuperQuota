@@ -47,16 +47,20 @@
 
 ---
 
-## 🆕 v1.6.0 全新上线：iPhone 端三端协同（Mac · Win · iOS）
+## 🆕 v1.6.1 重磅更新：零安装 iPhone PWA · 锁屏秒推 · Codex 抗抖动 & 极致低功耗
 
 <p align="center">
   <img src="assets/ios-showcase.png" alt="SuperQuota iPhone Native iOS App Showcase" width="100%" />
 </p>
 
-- **局域网 Bonjour 秒连电脑 Bridge（默认内网 IP）**：Mac 端与 Windows 端升级局域网 HTTP Bridge（`0.0.0.0:47821` + `_superquota._tcp` 自动广播），iPhone 打开即自动发现同一 Wi-Fi 下的电脑，点一下同步全部多号额度，告别手动输 `127.0.0.1`。
-- **手机端直接拉起官方登录页直连**：不依赖电脑在线也能用！支持在 iPhone 上通过系统 Safari 直接拉起 **OpenAI Codex、Claude Code、GitHub Copilot、Cursor、Antigravity** 官方登录页完成 OAuth / 设备码授权，令牌仅加密存储在 iOS 钥匙串。
-- **耗尽前阈值预警 + 重置前提前提醒**：支持自定义低电量阈值与重置前 5 / 15 / 30 分钟本地推送通知，离开电脑也能第一时间知道额度何时回血。
-- **三端统一授权（¥10 永久买断）**：第 1 个账号永久免费使用；同一枚离线激活码 `SQ-PRO1-...` 同时解锁 **macOS + Windows + iPhone** 全部无限多账号能力！
+- **iPhone 跨 Wi-Fi / 5G 随时可用（新增）**：Mac 端一键开启远程隧道并生成带访问口令的配对二维码，iPhone 扫码后在「同 Wi-Fi 局域网」与「远程地址」间自动切换；离开电脑网络也能实时看额度，断网时自动显示上次快照、永不白屏。公网访问强制口令校验，只暴露只读额度信息。
+- **iPhone 扫码零安装 PWA 看板（新增）**：Mac 顶栏新增二维码入口，同一 Wi-Fi 下用 iPhone 相机扫码即可秒开免安装看板并「添加到主屏幕」，不侧载 `.ipa` 也能随时随地看全机多号额度。
+- **手机锁屏秒推预警（Bark / 飞书 / 钉钉 / 企业微信 / Webhook）**：电脑端新增自定义 Webhook 推送（含一键测试通知）；同时 iPhone 原生 App 新增 **iOS 后台自动巡检 + 主动阈值/归零/重置回血本地推送**，离开电脑也能第一时间收到提醒。
+- **Codex 探测抗抖动与精准故障识别（重点优化）**：
+  - 精确区分「真正登录过期（401/403）」「接口限流（429）」与「代理节点 TLS 断流/超时」，彻底告别代理轻微抖动就误报“请重新登录”；
+  - 直连 API 瞬时故障自动重试、规范 `codex app-server` 握手，并新增 `~/.superquota/cache/` 私有非敏感快照缓存——遇到网络短波动自动沿用上次真实额度并给出柔和缓存提示，不闪红清空。
+- **macOS 性能与视觉修复**：彻底根治菜单栏 `effectiveAppearance` KVO 级联重绘导致的 CPU 满载问题（空闲稳定 **`0.0%` CPU**），并修复弹窗左上角 `SuperQuota` 标题折行瑕疵。
+- **三端协同 & 统一授权（¥10 永久买断）**：第 1 个账号永久免费使用；同一枚离线激活码 `SQ-PRO1-...` 同时解锁 **macOS + Windows + iPhone** 全部无限多账号能力，局域网 Bonjour 秒连或 iPhone 官方页直连随心切换！
 
 ---
 
@@ -103,13 +107,13 @@
 4. **官方发布包 SHA-256 校验值**（下载后可自行 `shasum -a 256` 核对）：
 
 <details>
-<summary><strong>展开查看 v1.6.0 官方安装包 SHA-256 校验值</strong></summary>
+<summary><strong>展开查看 v1.6.1 官方安装包 SHA-256 校验值</strong></summary>
 
 | 文件名 | 平台 | SHA-256 |
 | :--- | :---: | :--- |
-| `SuperQuota-macOS-arm64.dmg` | macOS v1.6.0 | `45c65e758a86b93e3844a1201d9f7543e98c1783afb6c20a8c7b6c4e4d38ae08` |
-| `SuperQuota-macOS-arm64.zip` | macOS v1.6.0 | `07674c37e4d4e3d2b2d263de1eb43e7071da113a0d8afd739c1b3c4aeb70ee26` |
-| `SuperQuota-iOS-v1.6.0-unsigned.ipa` | iPhone iOS 17+ | `7e0975d9897893b4bdc90395a6a831457084a9fa2109fdb91795456700dfdc9a` |
+| `SuperQuota-macOS-arm64.dmg` | macOS v1.6.1 | `16a2f76e5bdf57d0e55c1a2ac298d65d24152da24d50de162832c3c5c17b7846` |
+| `SuperQuota-macOS-arm64.zip` | macOS v1.6.1 | `eed5894ddf030b26b8463b728a1ac426fcf83552a0eaea8c215a3ced1ddee85c` |
+| `SuperQuota-iOS-v1.6.1-unsigned.ipa` | iPhone iOS 17+ v1.6.1 | `af64e9a35616fe6c51978dc6b7582e4b3a4c883bb4a443d46a9c3481b3bf867a` |
 | `SuperQuota_1.5.2_x64-setup.exe` | Windows 安装器 | `0c768e1f3d43bdbd78affc85734ce75e44bfbcd206993d5e893ea48e12402464` |
 | `SuperQuota-Windows-x64-portable.exe` | Windows 绿色版 | `e73eb0134ef546eaba32f2178f79d3ce4df3a3b4929fb02b10026d4f2d18b96e` |
 | `SuperQuota_1.5.2_x64_en-US.msi` | Windows MSI | `2a9ccf5dbaf94659b8da05741f62ce5e7b1d5bec002a0abe608922a9adccadc4` |
@@ -157,9 +161,10 @@
 - **标准安装向导**：下载 **`SuperQuota_x64-setup.exe`**（仅 3 MB，支持中文向导、开始菜单快捷方式与一键卸载）；
 - 首次运行若 Windows SmartScreen 弹出蓝色保护提示，点 **「更多信息」→「仍要运行」** 即可。
 
-### iPhone（iOS 17+ 原生版）
-- 下载 **`SuperQuota-iOS-v1.6.0-unsigned.ipa`**（仅 1.8 MB），可通过 **AltStore / SideStore / Sideloadly / 巨魔 TrollStore** 一键签名侧载安装到 iPhone；
-- 安装后打开若提示「允许访问本地网络」，点 **允许**，即可在同一 Wi-Fi 下自动发现并同步电脑端 SuperQuota，或直接点击 `+` 拉起官方登录页直连账号。
+### iPhone（iOS 17+ 原生版 / 零安装 PWA）
+- **免安装体验（推荐先试）**：在 Mac 版 SuperQuota 顶栏点二维码图标，同一 Wi-Fi 下用 iPhone 扫码打开 PWA 看板并「添加到主屏幕」即可；
+- **原生 iOS App**：下载 **`SuperQuota-iOS-v1.6.1-unsigned.ipa`**（仅 1.8 MB），通过 **AltStore / SideStore / Sideloadly / 巨魔 TrollStore** 一键签名侧载安装到 iPhone；
+- 安装后打开若提示「允许访问本地网络」与「允许通知」，点 **允许**，即可在同一 Wi-Fi 下自动发现电脑端、开启后台自动巡检，或直接点击 `+` 拉起官方登录页直连账号。
 
 ---
 
@@ -232,10 +237,15 @@
 
 ## 🇺🇸 English Overview
 
-**SuperQuota (v1.6.0)** is an ultra-lightweight, native **macOS menu bar (SwiftUI, 2 MB)**, **Windows system tray (Rust/Tauri v2, 3 MB)**, and **iPhone iOS 17+ app (SwiftUI, 1.8 MB)** AI coding quota &amp; rate-limit monitor with an Apple Liquid Glass UI.
+**SuperQuota (v1.6.1)** is an ultra-lightweight, native **macOS menu bar (SwiftUI, 2.3 MB)**, **Windows system tray (Rust/Tauri v2, 3 MB)**, and **iPhone iOS 17+ app (SwiftUI, 1.8 MB)** AI coding quota &amp; rate-limit monitor with an Apple Liquid Glass UI.
 
 - **Supported AI Coding Tools**: **Claude Code** (5h / weekly / Sonnet / Opus limits), **OpenAI Codex** (direct `auth.json` + OAuth login), **Cursor**, **Google Antigravity** (IDE / `agy` CLI multi-account slots), and **GitHub Copilot**.
-- **NEW in v1.6.0 — Native iPhone App + LAN Bonjour Bridge**: Auto-discovers your Mac/Windows desktop Bridge over local Wi-Fi (`_superquota._tcp`, zero loopback config), or signs into official agent OAuth login pages directly inside iOS Safari with Keychain-only storage.
+- **NEW in v1.6.1 — Zero-Install iPhone PWA, Bark/Webhook Push, Codex Anti-Jitter &amp; 0% Idle CPU**:
+  - Scan a QR code on Mac to open the install-free iPhone PWA dashboard over local Wi-Fi, or install the native iOS 17+ app with background refresh &amp; proactive local alerts;
+  - Use the iPhone app anywhere (other Wi-Fi or 5G): one-click remote tunnel on Mac + token-protected QR pairing, automatic LAN ↔ remote failover, and offline snapshot cache so the dashboard never goes blank;
+  - Push low-quota / reset-recovery notifications straight to your phone lock screen via **Bark / Feishu / DingTalk / WeCom / custom Webhook**;
+  - Resilient Codex probing with accurate error classification (proxy TLS drop vs. 401 expiry vs. 429 rate-limit), automatic retry, and private last-good snapshot caching;
+  - Eliminated a macOS `effectiveAppearance` KVO redraw loop (idle CPU down to **0.0%**) and polished the popover header layout.
 - **100% Local &amp; Privacy-First**: Zero cloud backend, zero telemetry, zero credential uploads—verifiable anytime via Little Snitch / Proxyman.
 - **Pricing**: **Free forever for your 1st account**; optional one-time **¥10 (~$1.99) Lifetime Pro** offline key unlocks unlimited multi-account tracking, smart switch alerts, floating HUD, and all 3 platforms (**macOS + Windows + iPhone**).
 - **Download**: Get `.dmg` / `.exe` / `.ipa` from [**GitHub Releases**](https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest) or visit the [**Landing Page**](https://chaodiaoxiaogithub.github.io/SuperQuota/).
