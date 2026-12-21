@@ -31,6 +31,8 @@
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://chaodiaoxiaogithub.github.io/SuperQuota/"><strong>🌐 产品官网</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://afdian.com/a/superquota"><strong>⚡ 爱发电官方主页</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="#security"><strong>🔐 隐私与安全</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="#pro"><strong>✦ ¥10 解锁三端 Pro</strong></a>
@@ -187,7 +189,9 @@
 
 ### 如何获取 Pro 激活码（¥10 永久买断）
 
-1. **扫码支付 ¥10**（微信或支付宝均可，付款备注建议填写你的 **GitHub 用户名或邮箱**）：
+- **官方爱发电自助支持与购买（推荐）**：[https://afdian.com/a/superquota](https://afdian.com/a/superquota)（支持微信 / 支付宝直接下单，永久买断 macOS + Windows + iPhone 三端通用）
+
+1. **或直接扫码支付 ¥10**（微信或支付宝均可，付款备注建议填写你的 **GitHub 用户名或邮箱**）：
 
 <div align="center">
   <table>
