@@ -49,20 +49,20 @@
 
 ---
 
-## 🆕 v1.6.1 重磅更新：零安装 iPhone PWA · 锁屏秒推 · Codex 抗抖动 & 极致低功耗
+## 🆕 v1.6.2 重磅更新：跨 Agent 一键断流交接 · 预警阈值可配 · 爱发电官方直购 & 三端协同
 
 <p align="center">
   <img src="assets/ios-showcase.png" alt="SuperQuota iPhone Native iOS App Showcase" width="100%" />
 </p>
 
-- **iPhone 跨 Wi-Fi / 5G 随时可用（新增）**：Mac 端一键开启远程隧道并生成带访问口令的配对二维码，iPhone 扫码后在「同 Wi-Fi 局域网」与「远程地址」间自动切换；离开电脑网络也能实时看额度，断网时自动显示上次快照、永不白屏。公网访问强制口令校验，只暴露只读额度信息。
-- **iPhone 扫码零安装 PWA 看板（新增）**：Mac 顶栏新增二维码入口，同一 Wi-Fi 下用 iPhone 相机扫码即可秒开免安装看板并「添加到主屏幕」，不侧载 `.ipa` 也能随时随地看全机多号额度。
-- **手机锁屏秒推预警（Bark / 飞书 / 钉钉 / 企业微信 / Webhook）**：电脑端新增自定义 Webhook 推送（含一键测试通知）；同时 iPhone 原生 App 新增 **iOS 后台自动巡检 + 主动阈值/归零/重置回血本地推送**，离开电脑也能第一时间收到提醒。
-- **Codex 探测抗抖动与精准故障识别（重点优化）**：
-  - 精确区分「真正登录过期（401/403）」「接口限流（429）」与「代理节点 TLS 断流/超时」，彻底告别代理轻微抖动就误报“请重新登录”；
-  - 直连 API 瞬时故障自动重试、规范 `codex app-server` 握手，并新增 `~/.superquota/cache/` 私有非敏感快照缓存——遇到网络短波动自动沿用上次真实额度并给出柔和缓存提示，不闪红清空。
-- **macOS 性能与视觉修复**：彻底根治菜单栏 `effectiveAppearance` KVO 级联重绘导致的 CPU 满载问题（空闲稳定 **`0.0%` CPU**），并修复弹窗左上角 `SuperQuota` 标题折行瑕疵。
-- **三端协同 & 统一授权（¥10 永久买断）**：第 1 个账号永久免费使用；同一枚离线激活码 `SQ-PRO1-...` 同时解锁 **macOS + Windows + iPhone** 全部无限多账号能力，局域网 Bonjour 秒连或 iPhone 官方页直连随心切换！
+- **额度耗尽前预警 + 一键跨 Agent 断流交接（v1.6.2 新增）**：
+  - 低额预警阈值支持自由切换（`10% / 15% / 20% / 30%`，默认 `20%`）；快见底与归零提醒均自动推荐最佳满血备用号（优先同平台，同平台无余量时自动跨平台兜底推荐）；
+  - 纯本地分块读取 Antigravity / OpenAI Codex / Claude Code 最近会话日志与当前 Git 现场，**自动脱敏常见 API Key、Token 与密码**，一键复制结构化交接提示词，粘给备用号或另一款 Agent 无缝续跑；同步支持本地/局域网 `GET /handoff` 接口与手机 PWA 看板「交接」按钮。
+- **iPhone 独立登录、跨 Wi-Fi / 5G 与扫码免安装 PWA**：
+  - Mac 顶栏点二维码即可用 iPhone 扫码秒开免安装 PWA 看板并添加到主屏幕；原生 iOS 端支持局域网 Bonjour 秒连、跨 Wi-Fi/5G 口令隧道自动切换与官方登录页独立直连，断网保留快照不白屏。
+- **手机锁屏秒推预警（Bark / 飞书 / 钉钉 / 企业微信 / Webhook）**：低额、耗尽与重置回血瞬间主动推送至手机锁屏。
+- **Codex 探测抗抖动 & 极致低功耗**：精准区分登录过期、限流与代理短抖动（保留快照不误报红），macOS 空闲稳定 **`0.0%` CPU**。
+- **三端协同 & 爱发电自助买断（¥10 永久有效）**：第 1 个账号永久免费使用；多号 Pro 支持在 [爱发电官方主页](https://afdian.com/a/superquota) 自助支持，同一枚离线激活码 `SQ-PRO1-...` 同时解锁 **macOS + Windows + iPhone** 三端！
 
 ---
 
@@ -109,13 +109,13 @@
 4. **官方发布包 SHA-256 校验值**（下载后可自行 `shasum -a 256` 核对）：
 
 <details>
-<summary><strong>展开查看 v1.6.1 官方安装包 SHA-256 校验值</strong></summary>
+<summary><strong>展开查看 v1.6.2 官方安装包 SHA-256 校验值</strong></summary>
 
 | 文件名 | 平台 | SHA-256 |
 | :--- | :---: | :--- |
-| `SuperQuota-macOS-arm64.dmg` | macOS v1.6.1 | `16a2f76e5bdf57d0e55c1a2ac298d65d24152da24d50de162832c3c5c17b7846` |
-| `SuperQuota-macOS-arm64.zip` | macOS v1.6.1 | `eed5894ddf030b26b8463b728a1ac426fcf83552a0eaea8c215a3ced1ddee85c` |
-| `SuperQuota-iOS-v1.6.1-unsigned.ipa` | iPhone iOS 17+ v1.6.1 | `af64e9a35616fe6c51978dc6b7582e4b3a4c883bb4a443d46a9c3481b3bf867a` |
+| `SuperQuota-macOS-arm64.dmg` | macOS v1.6.2 | `512bf507968fa5e977710e4d1c81c6545b081a4e8ea827d73873d1fb20b34d92` |
+| `SuperQuota-macOS-arm64.zip` | macOS v1.6.2 | `d069bddfe56f74b98512968f679901bf814ec9625b5072abba45f13c8fc229a8` |
+| `SuperQuota-iOS-v1.6.2-unsigned.ipa` | iPhone iOS 17+ v1.6.2 | `95c2e1150745e3fbd2ab2255bd9ae10543ad58b6a43b3e76a05189a76f55de75` |
 | `SuperQuota_1.5.2_x64-setup.exe` | Windows 安装器 | `0c768e1f3d43bdbd78affc85734ce75e44bfbcd206993d5e893ea48e12402464` |
 | `SuperQuota-Windows-x64-portable.exe` | Windows 绿色版 | `e73eb0134ef546eaba32f2178f79d3ce4df3a3b4929fb02b10026d4f2d18b96e` |
 | `SuperQuota_1.5.2_x64_en-US.msi` | Windows MSI | `2a9ccf5dbaf94659b8da05741f62ce5e7b1d5bec002a0abe608922a9adccadc4` |
@@ -165,7 +165,7 @@
 
 ### iPhone（iOS 17+ 原生版 / 零安装 PWA）
 - **免安装体验（推荐先试）**：在 Mac 版 SuperQuota 顶栏点二维码图标，同一 Wi-Fi 下用 iPhone 扫码打开 PWA 看板并「添加到主屏幕」即可；
-- **原生 iOS App**：下载 **`SuperQuota-iOS-v1.6.1-unsigned.ipa`**（仅 1.8 MB），通过 **AltStore / SideStore / Sideloadly / 巨魔 TrollStore** 一键签名侧载安装到 iPhone；
+- **原生 iOS App**：下载 **`SuperQuota-iOS-v1.6.2-unsigned.ipa`**（约 2.0 MB），通过 **AltStore / SideStore / Sideloadly / 巨魔 TrollStore** 一键签名侧载安装到 iPhone；
 - 安装后打开若提示「允许访问本地网络」与「允许通知」，点 **允许**，即可在同一 Wi-Fi 下自动发现电脑端、开启后台自动巡检，或直接点击 `+` 拉起官方登录页直连账号。
 
 ---
@@ -241,15 +241,14 @@
 
 ## 🇺🇸 English Overview
 
-**SuperQuota (v1.6.1)** is an ultra-lightweight, native **macOS menu bar (SwiftUI, 2.3 MB)**, **Windows system tray (Rust/Tauri v2, 3 MB)**, and **iPhone iOS 17+ app (SwiftUI, 1.8 MB)** AI coding quota &amp; rate-limit monitor with an Apple Liquid Glass UI.
+**SuperQuota (v1.6.2)** is an ultra-lightweight, native **macOS menu bar (SwiftUI, ~2.5 MB)**, **Windows system tray (Rust/Tauri v2, 3 MB)**, and **iPhone iOS 17+ app (SwiftUI, ~2.0 MB)** AI coding quota &amp; rate-limit monitor with an Apple Liquid Glass UI.
 
 - **Supported AI Coding Tools**: **Claude Code** (5h / weekly / Sonnet / Opus limits), **OpenAI Codex** (direct `auth.json` + OAuth login), **Cursor**, **Google Antigravity** (IDE / `agy` CLI multi-account slots), and **GitHub Copilot**.
-- **NEW in v1.6.1 — Zero-Install iPhone PWA, Bark/Webhook Push, Codex Anti-Jitter &amp; 0% Idle CPU**:
-  - Scan a QR code on Mac to open the install-free iPhone PWA dashboard over local Wi-Fi, or install the native iOS 17+ app with background refresh &amp; proactive local alerts;
-  - Use the iPhone app anywhere (other Wi-Fi or 5G): one-click remote tunnel on Mac + token-protected QR pairing, automatic LAN ↔ remote failover, and offline snapshot cache so the dashboard never goes blank;
-  - Push low-quota / reset-recovery notifications straight to your phone lock screen via **Bark / Feishu / DingTalk / WeCom / custom Webhook**;
-  - Resilient Codex probing with accurate error classification (proxy TLS drop vs. 401 expiry vs. 429 rate-limit), automatic retry, and private last-good snapshot caching;
-  - Eliminated a macOS `effectiveAppearance` KVO redraw loop (idle CPU down to **0.0%**) and polished the popover header layout.
+- **NEW in v1.6.2 — 1-Click Cross-Agent Handoff, Configurable Low-Quota Thresholds &amp; 3-Platform Sync**:
+  - Configurable low-quota alert thresholds (`10% / 15% / 20% / 30%`) with smart alternate-account recommendation (same provider first, then cross-provider fallback);
+  - **1-click local cross-agent handoff**: reads recent Antigravity / Codex / Claude Code sessions + Git working tree locally, auto-redacts API keys &amp; tokens, and copies a structured handoff prompt (also available via `GET /handoff` &amp; iPhone PWA);
+  - Zero-install iPhone PWA via QR code, cross-Wi-Fi/5G token-protected tunnel with offline snapshot cache, and **Bark / Feishu / DingTalk / WeCom / Webhook** lock-screen alerts;
+  - Resilient Codex probing with anti-jitter snapshot cache and **0.0% idle CPU** on macOS.
 - **100% Local &amp; Privacy-First**: Zero cloud backend, zero telemetry, zero credential uploads—verifiable anytime via Little Snitch / Proxyman.
 - **Pricing**: **Free forever for your 1st account**; optional one-time **¥10 (~$1.99) Lifetime Pro** offline key unlocks unlimited multi-account tracking, smart switch alerts, floating HUD, and all 3 platforms (**macOS + Windows + iPhone**).
 - **Download**: Get `.dmg` / `.exe` / `.ipa` from [**GitHub Releases**](https://github.com/chaodiaoxiaogithub/SuperQuota/releases/latest) or visit the [**Landing Page**](https://chaodiaoxiaogithub.github.io/SuperQuota/).
